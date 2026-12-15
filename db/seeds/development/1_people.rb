@@ -10,7 +10,7 @@ require Rails.root.join("db", "seeds", "support", "person_seeder")
 class ZsvPersonSeeder < PersonSeeder
   def amount(role_type)
     case role_type.name.demodulize
-    when "Aktivmitglied" then 5
+    when "Aktivmitglied", "Einzelmitglied" then 5
     else 1
     end
   end

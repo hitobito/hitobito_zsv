@@ -8,17 +8,17 @@
 class Group::LokalgruppeMitglieder < ::Group
   ### ROLES
 
-  class Aktivmitglied < ::Role
+  class Einzelmitglied < ::Role
   end
 
   class Passivmitglied < ::Role
   end
 
-  class Veteran < ::Role
+  class Ehrenmitglied < ::Role
   end
 
-  class Goenner < ::Role
+  class Freimitglied < ::Role
   end
 
-  roles Aktivmitglied, Passivmitglied, Veteran, Goenner
+  roles Einzelmitglied, Passivmitglied, Ehrenmitglied, Freimitglied
 end
