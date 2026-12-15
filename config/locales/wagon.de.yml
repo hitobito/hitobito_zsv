@@ -177,21 +177,21 @@ de:
         one: Mitglied
         other: Mitglieder
 
-      group/lokalgruppe_mitglieder/aktivmitglied:
-        one: Aktivmitglied
-        other: Aktivmitglieder
+      group/lokalgruppe_mitglieder/einzelmitglied:
+        one: Einzelmitglied
+        other: Einzelmitglieder
 
       group/lokalgruppe_mitglieder/passivmitglied:
         one: Passivmitglied
         other: Passivmitglieder
 
-      group/lokalgruppe_mitglieder/veteran:
-        one: "Veteran:in"
-        other: "Veteran:innen"
+      group/lokalgruppe_mitglieder/ehrenmitglied:
+        one: Ehrenmitglied
+        other: Ehrenmitglieder
 
-      group/lokalgruppe_mitglieder/goenner:
-        one: "Gönner:in"
-        other: "Gönner:innen"
+      group/lokalgruppe_mitglieder/freimitglied:
+        one: Freimitglied
+        other: Freimitglieder
 
       group/lokalgruppe_kontakte/kontakt:
         one: Kontakt

@@ -50,10 +50,10 @@ of Zsv.
         * Leitung: [:group_full]
         * Mitglied: [:group_read]
       * Mitglieder
-        * Aktivmitglied: []
+        * Einzelmitglied: []
         * Passivmitglied: []
-        * Veteran:in: []
-        * Gönner:in: []
+        * Ehrenmitglied: []
+        * Freimitglied: []
       * Kontakte
         * Kontakt: []
 
